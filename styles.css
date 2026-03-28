@@ -1,0 +1,237 @@
+    #header {
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        display: flex;
+        font-size: x-large;
+        font-weight: bold;
+        align-items: center;
+        justify-content: center;
+        background-color: rgb(214, 205, 194);
+        text-shadow: 2px 2px 2px rgb(255, 255, 255);
+        outline: 2px solid rgb(0, 0, 0);
+        width: fit-content;
+        padding-left: 2%;
+        padding-right: 2%;
+        margin: auto;
+        margin-top: 1%;
+        margin-bottom: 1%;
+
+        transition: transform 0.2s;
+
+        opacity: 0;
+        animation: fadeIn 0.6s ease-out forwards;
+    }
+    @keyframes fadeIn {
+                to {
+                    opacity: 1;
+                }
+            }
+
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: rgb(218, 198, 172);
+    }
+#header:hover {
+    transform: scale(1.05);
+}
+
+.linebreak {
+    background-color: rgb(0, 0, 0);
+    margin: 15px;
+    font-size: 3px;
+    color: hsla(0, 0%, 0%, 0);
+}
+
+#description {
+    font-size: xx-large;
+    text-align: center;
+    margin: 15px;
+    padding-top:1%;
+}
+
+#subdesc {
+    font-size: x-large;
+    text-align: center;
+    padding-bottom: 1%;
+}
+#contact-hover {
+    display: none;
+}
+#contact{
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 15px;
+    font-size: large;
+    font-weight: bold;
+    padding: 3px;
+    outline: 2px solid rgb(28, 46, 30);
+    background-color: rgb(90, 100, 83);
+    color: rgb(255, 255, 255);
+}
+
+#contact:hover+#contact-hover {
+    display: block;
+    position: absolute;
+    top: 3%;
+    left: 0;
+    margin: 15px;
+    font-size: large;
+    font-weight: bold;
+    padding: 3px;
+    background-color: aliceblue;
+}
+
+#hovercontentdescription{
+    display: none;
+}
+
+#hovercontent:hover+#hovercontentdescription {
+    width: fit-content;
+    display: block;
+}
+
+#cerobapictureone{
+    position:absolute;
+    margin-top: 0%;
+    border-radius: 8%;
+    margin-left: 15%;
+}
+
+.remove_hyperlink_style {
+    color: inherit;
+    text-decoration: none;
+}
+
+.remove_hyperlink_style:hover {
+    color:rgb(30, 54, 38);
+    animation-name: spin;
+    animation-duration: 1ms;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+@keyframes spin {
+    from {
+        transform:rotate(0deg);
+    }
+    to {
+        transform:rotate(360deg);
+    }
+}
+
+#background{
+    position: absolute;
+    z-index: -1;
+    height: 10vh;
+    width: 99%;
+}
+
+#background img {
+    object-fit: fill;
+    width: 100%;
+    height: 100%;
+}
+
+#cerobapicturetwo{
+    position:absolute;
+    margin-top: 0%;
+    border-radius: 8%;
+    margin-left: 75%;
+}
+
+#content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+}
+
+.remove_hyperlink_style_button {
+    color: inherit;
+    text-decoration: none;
+}
+
+.remove_hyperlink_style_button:hover {
+    color:rgb(30, 34, 54);
+}
+
+#cursor{
+        cursor:pointer;
+        all: unset;
+        outline: 4px solid rgb(0, 0, 0);
+        border-radius: 10%;
+        padding: 5px;
+        background-color: rgb(241, 152, 130);
+}
+
+#cursor:hover {
+    background-color: rgb(243, 205, 161);
+    color: rgb(12, 29, 9);
+}
+
+#importantinfo{
+    margin-top: 2%;
+    margin-left: 60%;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    color: rgb(44, 15, 7);
+
+    transition: transform 0.2s;
+
+}
+#importantinfo:hover {
+    transform: scale(1.05);
+}
+
+#backgroundtwo{
+    position: absolute;
+    z-index: -1;
+    margin-top: 16%;
+    height: 12vh;
+    width: 99%;
+}
+
+#backgroundtwo img {
+    object-fit: fill;
+    width: 100%;
+    height: 100%;
+}
+
+#specialdownload{
+    position:absolute;
+    margin-top: 0%;
+    border-radius: 50%;
+    margin-left: 15%;
+}
+
+#download{
+    margin-top: 2%;
+    margin-left: 27%;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    color: rgb(7, 44, 13);
+
+    transition: transform 0.2s;
+
+}
+#download:hover {
+    transform: scale(1.05);
+}
+
+#cursortwo{
+        cursor:pointer;
+        all: unset;
+        outline: 4px solid rgb(0, 0, 0);
+        border-radius: 10%;
+        padding: 5px;
+        background-color: rgb(145, 219, 142);
+}
+
+#cursortwo:hover {
+    background-color: rgb(161, 243, 172);
+    color: rgb(12, 29, 9);
+}
